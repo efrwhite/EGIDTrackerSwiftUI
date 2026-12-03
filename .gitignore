@@ -19,3 +19,4 @@ Pods/
 
 # Optional: keep the workspace (recommended for CocoaPods projects)
 # (Do NOT ignore *.xcworkspace)
+GoogleService-Info.plist
